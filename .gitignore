@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+.venv/
+venv/
+
+# Blender backup and temporary files
+*.blend1
+*.blend2
+*_autosave.blend
+*.blend@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Original animation recording
+screenshots/wing_motion.mp4
